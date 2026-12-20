@@ -1,0 +1,32 @@
+[
+  {
+    "path": "config/area_names.json",
+    "sha256": "815c539a1518d0edbc68a1f9b4c4de6b7f9ccc63d72745fc25b09927c39ac47f",
+    "bytes": 2121
+  },
+  {
+    "path": "results/yolov8n_50epochs/weights/best.pt",
+    "sha256": "c569b3394adf458bbe29ca3e268d3887bf979107dbbff774eb90cf47dff703ea",
+    "bytes": 6249706
+  },
+  {
+    "path": "results/yolov8n_region_50epochs/weights/best.pt",
+    "sha256": "fc48f1f32a955e5179b0b202e0e4a4c7287c7ad8f11250b725b826d20fea91c7",
+    "bytes": 6250922
+  },
+  {
+    "path": "yolov8n.pt",
+    "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "bytes": 6549796
+  },
+  {
+    "path": "~/.EasyOCR/model/craft_mlt_25k.pth",
+    "sha256": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "bytes": 83152330
+  },
+  {
+    "path": "~/.EasyOCR/model/japanese_g2.pth",
+    "sha256": "afbb32b0485297de5a7c1f59aeecac12c69f32b15cedd3c3d8c2e8529de85af3",
+    "bytes": 17321277
+  }
+]
